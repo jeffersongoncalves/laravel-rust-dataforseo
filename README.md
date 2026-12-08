@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-dataforseo](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-dataforseo = { git = "https://github.com/jeffersongoncalves/laravel-rust-dataforseo" }
+laravel-rust-dataforseo = "0.2"
 ```
 
 ```rust
